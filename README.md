@@ -1,6 +1,24 @@
-# Getting Started with Create React App
+# Exoplanet Star Map
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An interactive 3D visualization web application that displays exoplanets and stars in a three-dimensional space. Built for NASA Space Apps Challenge, this project allows users to explore the universe by navigating through a 3D star map and discovering exoplanets.
+
+## Description
+
+Exoplanet Star Map is a web-based application that visualizes exoplanets and their host stars in an interactive 3D environment. Users can explore the cosmos, learn about different exoplanets, and interact with a beautiful 3D representation of our galaxy. The application fetches real exoplanet data and renders it using WebGL-based 3D graphics.
+
+## Technologies Used
+
+- **Frontend Framework**: React 18.3.1
+- **3D Graphics**: Three.js 0.169.0
+- **React Three.js Integration**: @react-three/fiber 8.17.9
+- **3D Helpers**: @react-three/drei 9.114.0
+- **Backend**: Express.js 4.21.0
+- **Database**: MongoDB with Mongoose 8.7.0
+- **HTTP Client**: Axios 1.7.7
+- **3D Controls**: dat.gui 0.7.9
+- **Build Tool**: Create React App / React Scripts 5.0.1
+- **Testing**: React Testing Library, Jest
+- **CORS**: cors 2.8.5
 
 ## Available Scripts
 
